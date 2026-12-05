@@ -171,9 +171,9 @@ export function LiveIndustrialDashboard() {
             isLoading={false}
           />
           <MetricCard
-            icon={<Flame className="h-5 w-5" />}
-            label="LP Tokens"
-            value="Burned"
+            icon={<Lock className="h-5 w-5" />}
+            label="Locked Supply"
+            value="50M (Streamflow)"
             change="On-chain"
             color="text-orange-500"
             isLoading={false}

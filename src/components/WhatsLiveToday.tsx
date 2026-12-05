@@ -1,3 +1,4 @@
+import { INTEREST_SETTING_DISCLOSURE } from "@/lib/complianceCopy";
 import { GlassCard } from "@/components/ui/glass-card";
 import { CheckCircle2, Hammer } from "lucide-react";
 
@@ -7,8 +8,8 @@ interface StatusItem {
 }
 
 const items: StatusItem[] = [
-  { status: "live", text: "Token deployed on Solana Token-2022. Contract verified, mint revoked, LP burned." },
-  { status: "live", text: "The token has a display-only interest setting from its creation. It does not create or pay tokens." },
+  { status: "live", text: "Token deployed on Solana Token-2022. Mint and freeze authority revoked. 50M TRN locked on Streamflow until September 2027. Liquidity is provided by the founder's wallet and is not locked." },
+  { status: "live", text: INTEREST_SETTING_DISCLOSURE },
   { status: "live", text: "Carolina Terrain LLC operating as licensed contractor (NC #CL.1872)." },
   { status: "live", text: "Terrain Vision AI live for site analysis." },
   { status: "live", text: "Stormwater SCM live for compliance documentation." },
@@ -17,7 +18,7 @@ const items: StatusItem[] = [
   { status: "building", text: "Terrain Nexus API — unifying backend layer, scaffolded." },
 ];
 
-const LAST_UPDATED = "May 6, 2026";
+const LAST_UPDATED = "December 5, 2026";
 
 export default function WhatsLiveToday() {
   return (

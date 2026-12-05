@@ -192,32 +192,30 @@ export function ConstraintProof() {
   const constraintCards = [
     {
       icon: <Lock className="w-5 h-5" />,
-      title: 'LP Lock Status',
+      title: 'Liquidity Pool',
       status: constraints?.lpLock?.isLocked ? 'locked' as const : 'active' as const,
-      statusLabel: lpLockDate ? `Locked ${lpDaysRemaining}+ days` : 'Status Pending',
+      statusLabel: 'Not burned or locked',
       verificationStatus: getVerificationStatus('lpLock'),
       details: (
         <>
           <div className="flex justify-between">
             <span>Status:</span>
             <span className={`font-medium ${constraints?.lpLock?.isLocked ? 'text-green-400' : 'text-yellow-400'}`}>
-              {constraints?.lpLock?.isLocked ? 'LOCKED' : 'UNVERIFIED'}
+              Not burned or locked
             </span>
           </div>
           <div className="flex justify-between">
             <span>Platform:</span>
-            <span className="font-medium text-foreground">{constraints?.lpLock?.platform || 'Raydium'}</span>
+            <span className="font-medium text-foreground">Raydium</span>
           </div>
           {lpLockDate && (
             <div className="flex justify-between">
-              <span>Unlocks:</span>
-              <span className="font-medium text-foreground">{format(lpLockDate, 'MMM d, yyyy')}</span>
+              <span>Streamflow lock:</span>
+              <span className="font-medium text-foreground">50M TRN until September 2027</span>
             </div>
           )}
           <p className="text-xs mt-2 text-muted-foreground/70">
-            {constraints?.lpLock?.isLocked 
-              ? 'LP tokens cannot be withdrawn until unlock date.'
-              : 'LP lock status requires manual verification on Solscan.'}
+            The founder's wallet holds 100% of LP tokens. Liquidity is not burned or locked and can be withdrawn.
           </p>
         </>
       ),
@@ -260,27 +258,27 @@ export function ConstraintProof() {
     },
     {
       icon: <Clock className="w-5 h-5" />,
-      title: 'Team Vesting',
+      title: 'Streamflow Lock',
       status: 'active' as const,
-      statusLabel: `${vestingDaysRemaining} days remaining`,
+      statusLabel: 'Until September 2027',
       verificationStatus: 'unverified' as VerificationStatus, // Team vesting is off-chain currently
       details: (
         <>
           <div className="flex justify-between">
-            <span>Team Allocation:</span>
-            <span className="font-medium text-foreground">10%</span>
+            <span>Locked supply:</span>
+            <span className="font-medium text-foreground">50M TRN</span>
           </div>
           <div className="flex justify-between">
-            <span>Vesting Period:</span>
-            <span className="font-medium text-foreground">24 months</span>
+            <span>Locked until:</span>
+            <span className="font-medium text-foreground">September 2027</span>
           </div>
           <div className="flex justify-between">
-            <span>Monthly Unlock:</span>
-            <span className="font-medium text-foreground">4.17%</span>
+            <span>Other founder holdings:</span>
+            <span className="font-medium text-foreground">Not locked</span>
           </div>
           <div className="mt-2">
             <div className="flex justify-between text-xs mb-1">
-              <span>Progress</span>
+              <span>Legacy schedule. Not the Streamflow lock.</span>
               <span>{vestingProgress.toFixed(1)}%</span>
             </div>
             <div className="h-1.5 bg-muted rounded-full overflow-hidden">
@@ -291,7 +289,7 @@ export function ConstraintProof() {
             </div>
           </div>
           <p className="text-xs mt-2 text-yellow-400/80">
-            ⚠️ Team vesting is currently off-chain. On-chain vesting contract planned.
+            50M TRN are locked on Streamflow until September 2027. The treasury wallet holds about 254M TRN and is not locked.
           </p>
         </>
       ),

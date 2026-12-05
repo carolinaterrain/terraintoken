@@ -13,7 +13,7 @@ export const TrustDashboard = () => {
     { label: "Licensed and Insured Business", passed: true, score: 20 },
     { label: "Team Doxxed & Verified", passed: true, score: 20 },
     { label: "Contract Verified (Solscan)", passed: true, score: 15, note: "No formal smart contract audit has been performed" },
-    { label: "Liquidity Locked", passed: true, score: 15 },
+    { label: "Locked Supply: 50M (Streamflow)", passed: true, score: 15 },
     { label: "No Hidden Mints", passed: true, score: 15 },
     { label: "Active Development", passed: true, score: 15 },
   ];

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Users, Database, Lock, Flame, Hash } from "lucide-react";
+import { Users, Database, Lock, Hash } from "lucide-react";
 import { useTokenData } from "@/providers/TokenDataProvider";
 import { GlassCard } from "@/components/ui/glass-card";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -28,7 +28,7 @@ export function LiveTokenStats() {
     { label: "Holders (live)", value: holders.toLocaleString(), icon: Users, color: "text-amber-500", loading: isLoading },
     { label: "Fixed Supply", value: "1,250,000,000", icon: Database, color: "text-primary", loading: false },
     { label: "Mint Authority", value: "Revoked", icon: Lock, color: "text-terrain-purple", loading: false },
-    { label: "LP Tokens", value: "Burned", icon: Flame, color: "text-orange-500", loading: false },
+    { label: "Locked Supply", value: "50M (Streamflow)", icon: Lock, color: "text-orange-500", loading: false },
     { label: "Decimals", value: "9", icon: Hash, color: "text-cyan-500", loading: false },
   ];
 

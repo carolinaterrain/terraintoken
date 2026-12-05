@@ -28,7 +28,7 @@ function offenders(pattern: RegExp) {
 describe("compliance copy", () => {
   it("uses the exact owner-approved interest-setting sentence", () => {
     expect(INTEREST_SETTING_DISCLOSURE).toBe(
-      "The token has a display-only interest setting from its creation. It does not create or pay tokens."
+      "The token's interest-bearing display setting was set to 0 on November 24, 2026. It never created or paid tokens."
     );
   });
 

@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 
 const CONTRACT = TRN_MINT_ADDRESS;
 const SOLSCAN_URL = `https://solscan.io/token/${CONTRACT}`;
-const LAST_UPDATED = "May 6, 2026";
+const LAST_UPDATED = "December 5, 2026";
 const VERSION = "3.0";
 
 const TOC = [
@@ -116,7 +116,7 @@ const Whitepaper = () => {
         <title>Whitepaper — $TRN | The Incentive Layer of the Terrain Ecosystem</title>
         <meta
           name="description"
-          content={`The Terrain Token v3 whitepaper. Solana Token-2022, 1.25B fixed supply, mint revoked, LP burned. An incentive layer tied to a licensed NC drainage contractor — not an investment, not a security. Contract: ${CONTRACT}.`}
+          content={`The Terrain Token v3 whitepaper. Solana Token-2022, 1.25B fixed supply, mint and freeze authority revoked. An incentive layer tied to a licensed NC drainage contractor. Not an investment, not a security. Contract: ${CONTRACT}.`}
         />
         <link rel="canonical" href="https://terraintoken.com/whitepaper" />
       </Helmet>
@@ -280,9 +280,9 @@ const Whitepaper = () => {
                       ["Contract Address", <ContractAddress key="c" />],
                       ["Total Supply", "1,250,000,000 (fixed)"],
                       ["Mint Authority", "Revoked (no future minting possible)"],
-                      ["Liquidity Pool", "Burned (LP cannot be withdrawn)"],
+                      ["Liquidity Pool", "Founder-provided. Not burned or locked."],
                       ["Metadata", "Locked"],
-                      ["Founder Allocation", "Time-locked"],
+                      ["Founder Allocation", "50M TRN locked on Streamflow until September 2027. Treasury holds about 254M TRN and is not locked."],
                       ["Interest Setting", INTEREST_SETTING_DISCLOSURE],
                       [
                         "Verification",
@@ -314,24 +314,14 @@ const Whitepaper = () => {
                 security. Minting is permanently revoked and the supply is fixed at 1,250,000,000.
               </P>
 
-              <H3>3.4 What "LP Burned" Means in Practice</H3>
-              <P>The liquidity provider tokens — which represent ownership of the TRN/SOL liquidity pool — were destroyed at deployment. This means:</P>
-              <ul className="list-disc pl-6 space-y-2 mb-4 text-sm md:text-base text-foreground/85">
-                <li><strong>The protocol cannot rug-pull the liquidity.</strong> No one holds the keys to the LP, including the founders.</li>
-                <li><strong>Liquidity is permanent.</strong> The pool cannot be withdrawn, only traded into.</li>
-                <li><strong>Verifiable on-chain.</strong> The LP wallet address is publicly known and the burn transaction is permanent.</li>
-              </ul>
+              <H3>3.4 Liquidity and Locks</H3>
               <P>
-                This is one of several deliberate steps to remove discretion from the operating team. The fewer
-                levers the team controls, the fewer ways the project can deviate from the on-chain reality stated in
-                this document.
+                The Raydium liquidity pool is supplied from the founder's wallet and is not burned or locked, so it can be withdrawn. 50M TRN are locked on Streamflow until September 2027. The treasury wallet H3WwWaX1Afj2kpCsCsawZqxk5CHpXDHz9FzLgZmyPecu holds about 254M TRN and is not locked. These facts are public on Solscan and RugCheck.
               </P>
 
-              <H3>3.5 Founder Allocation: Time-Locked</H3>
+              <H3>3.5 Founder Holdings and Streamflow Lock</H3>
               <P>
-                The founder allocation is held in a time-locked account. This is verifiable on-chain. The lock
-                prevents any concentrated team selling pressure during the window when such selling would be most
-                damaging to community participants.
+                The founder's wallet holds 100% of the Raydium LP tokens. They are not burned or locked. 50M TRN are locked in a Streamflow vault until September 2027. The treasury wallet holds about 254M TRN and is not locked. The Streamflow lock does not lock the liquidity pool or all founder holdings.
               </P>
 
               <H3>3.6 The Naming Collision — Read This Carefully</H3>
@@ -423,7 +413,7 @@ const Whitepaper = () => {
               <GlassCard className="p-5 md:p-6 mb-4">
                 <ul className="space-y-2.5">
                   {[
-                    { s: "live" as const, t: "Token deployed on Solana Token-2022. Contract verified, mint revoked, LP burned." },
+                    { s: "live" as const, t: "Token deployed on Solana Token-2022. Mint and freeze authority revoked. 50M TRN locked on Streamflow until September 2027. Liquidity is provided by the founder's wallet and is not locked." },
                     { s: "live" as const, t: INTEREST_SETTING_DISCLOSURE },
                     { s: "live" as const, t: "Carolina Terrain LLC operating as licensed contractor (NC #CL.1872)." },
                     { s: "live" as const, t: "TerrainVision AI live for site analysis." },
@@ -672,7 +662,7 @@ const Whitepaper = () => {
                   "Total supply equals 1,250,000,000 on Solscan",
                   "Mint authority is disabled on Solscan",
                   "Token-2022 program is in use on Solscan",
-                  "LP burn transaction is verifiable on Solana",
+                  "The founder holds 100% of LP tokens. Liquidity is not burned or locked. 50M TRN are locked on Streamflow until September 2027.",
                   "Carolina Terrain LLC is licensed under NC #CL.1872 (verifiable through state systems)",
                   "At least one operational ecosystem site (terrainvision-ai.com, stormwaterscm.com, or www.carolinaterrain.com) resolves correctly",
                 ].map((item, i) => (

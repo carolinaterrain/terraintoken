@@ -7,4 +7,6 @@
 - [x] 5. Remove Carolina Terrain business financials from token pages
 - [x] 6. Remove /goblin-cave, prediction game, whale alerts, leaderboards, mystery boxes, voting, Burn Band, price/market-cap bars
 - [x] 7. Keep contract address, Solscan links, risk/terms/privacy, proof & transparency pages
+- [x] Text-only accuracy correction (Dec 5 2026): liquidity ownership, 50M Streamflow lock, unlocked treasury, zero interest display setting and update dates.
+
 - [x] 8. Add hero line: "$TRN rewards verified physical work. It is not an investment and carries no expectation of profit."

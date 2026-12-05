@@ -145,11 +145,9 @@ const Tokenomics = () => {
               </p>
             </GlassCard>
             <GlassCard className="p-6">
-              <h4 className="font-display text-lg font-bold mb-3 text-primary">What does "LP burned" mean?</h4>
+              <h4 className="font-display text-lg font-bold mb-3 text-primary">Is the liquidity locked?</h4>
               <p className="font-body text-sm text-muted-foreground">
-                The liquidity pool tokens were destroyed at launch. That means liquidity cannot be withdrawn or
-                rugged by anyone — including the team. The pool is permanently locked into the market, and the
-                burn transaction is verifiable on-chain.
+                No. The Raydium liquidity pool is supplied from the founder's wallet and is not burned or locked. 50M TRN are locked on Streamflow until September 2027. The treasury wallet holds about 254M TRN and is not locked. All of this can be checked on Solscan.
               </p>
             </GlassCard>
           </div>

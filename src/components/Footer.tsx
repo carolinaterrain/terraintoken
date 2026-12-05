@@ -70,8 +70,8 @@ const Footer = () => {
             />
             <StatCard 
               icon={<Flame className="h-4 w-4 text-orange-500" />}
-              label="Liquidity"
-              value="LP Burned"
+              label="Locked Supply"
+              value="50M (Streamflow)"
             />
           </div>
         </div>

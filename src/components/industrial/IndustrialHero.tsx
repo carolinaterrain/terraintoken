@@ -188,9 +188,9 @@ export function IndustrialHero() {
               label="Mint Authority"
             />
             <StatCard 
-              icon={<Shield className="h-5 w-5 text-accent" />}
-              value="Burned"
-              label="LP Tokens"
+              icon={<Lock className="h-5 w-5 text-accent" />}
+              value="50M (Streamflow)"
+              label="Locked Supply"
             />
           </motion.div>
 

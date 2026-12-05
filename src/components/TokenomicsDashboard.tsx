@@ -20,8 +20,8 @@ const allocationTemplates: TokenAllocation[] = [
     name: "DEX Liquidity",
     percentage: 50,
     color: "hsl(var(--primary))",
-    description: "Locked liquidity pool",
-    status: "Locked"
+    description: "Founder-provided liquidity. Not burned or locked.",
+    status: "Not locked"
   },
   {
     name: "Treasury",
@@ -41,8 +41,8 @@ const allocationTemplates: TokenAllocation[] = [
     name: "Team",
     percentage: 10,
     color: "hsl(var(--stone-gray))",
-    description: "12mo lock + quarterly vest",
-    status: "Vested"
+    description: "50M TRN locked on Streamflow until September 2027. Other founder holdings are not locked.",
+    status: "50M locked"
   }
 ];
 
@@ -101,7 +101,7 @@ const TokenomicsDashboard = memo(() => {
                 50% allocated to DEX Liquidity,
                 25% to Treasury,
                 15% to Community Rewards,
-                and 10% to Team with vesting.
+                and 10% to Team. Only 50M TRN are locked on Streamflow until September 2027.
               </desc>
               <circle
                 cx="140"
@@ -232,9 +232,9 @@ const TokenomicsDashboard = memo(() => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="text-center">
             <Lock className="w-12 h-12 text-primary mx-auto mb-3" />
-            <h4 className="font-display font-semibold mb-2">Liquidity Locked</h4>
+            <h4 className="font-display font-semibold mb-2">Locked Supply</h4>
             <p className="text-sm text-muted-foreground">
-              50% of supply in locked LP tokens. No rug pull possible.
+              50M (Streamflow). Locked until September 2027. Raydium liquidity is not burned or locked.
             </p>
           </div>
           <div className="text-center">
@@ -246,9 +246,9 @@ const TokenomicsDashboard = memo(() => {
           </div>
           <div className="text-center">
             <CheckCircle className="w-12 h-12 text-primary mx-auto mb-3" />
-            <h4 className="font-display font-semibold mb-2">Team Vested</h4>
+            <h4 className="font-display font-semibold mb-2">Founder Holdings</h4>
             <p className="text-sm text-muted-foreground">
-              12-month cliff + quarterly release. Long-term alignment.
+              The founder's wallet holds 100% of LP tokens. The treasury holds about 254M TRN and is not locked.
             </p>
           </div>
         </div>
