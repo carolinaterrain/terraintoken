@@ -20,8 +20,8 @@ const allocationTemplates: TokenAllocation[] = [
     name: "DEX Liquidity",
     percentage: 50,
     color: "hsl(var(--primary))",
-    description: "Founder-provided liquidity. Not burned or locked.",
-    status: "Not locked"
+    description: "Permanently locked (Raydium Burn & Earn).",
+    status: "Permanently locked"
   },
   {
     name: "Treasury",
@@ -234,7 +234,7 @@ const TokenomicsDashboard = memo(() => {
             <Lock className="w-12 h-12 text-primary mx-auto mb-3" />
             <h4 className="font-display font-semibold mb-2">Locked Supply</h4>
             <p className="text-sm text-muted-foreground">
-              50M (Streamflow). Locked until September 2027. Raydium liquidity is not burned or locked.
+              50M (Streamflow). Locked until September 2027. Raydium liquidity is permanently locked (Raydium Burn & Earn).
             </p>
           </div>
           <div className="text-center">
@@ -248,7 +248,7 @@ const TokenomicsDashboard = memo(() => {
             <CheckCircle className="w-12 h-12 text-primary mx-auto mb-3" />
             <h4 className="font-display font-semibold mb-2">Founder Holdings</h4>
             <p className="text-sm text-muted-foreground">
-              The founder's wallet holds 100% of LP tokens. The treasury holds about 254M TRN and is not locked.
+              The treasury holds about 254M TRN and is not locked.
             </p>
           </div>
         </div>

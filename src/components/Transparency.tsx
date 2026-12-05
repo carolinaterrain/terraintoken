@@ -47,9 +47,9 @@ const Transparency = () => {
     },
     {
       icon: Lock,
-      label: "Liquidity Status",
-      value: "Community Pool",
-      description: "Fair community launch",
+      label: "Liquidity",
+      value: "Permanently locked",
+      description: "Raydium Burn & Earn, Dec 5, 2026",
       copyable: false,
     },
   ];

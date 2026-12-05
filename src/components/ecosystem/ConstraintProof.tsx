@@ -194,14 +194,14 @@ export function ConstraintProof() {
       icon: <Lock className="w-5 h-5" />,
       title: 'Liquidity Pool',
       status: constraints?.lpLock?.isLocked ? 'locked' as const : 'active' as const,
-      statusLabel: 'Not burned or locked',
+      statusLabel: 'Permanently locked (Raydium Burn & Earn)',
       verificationStatus: getVerificationStatus('lpLock'),
       details: (
         <>
           <div className="flex justify-between">
             <span>Status:</span>
             <span className={`font-medium ${constraints?.lpLock?.isLocked ? 'text-green-400' : 'text-yellow-400'}`}>
-              Not burned or locked
+              Permanently locked (Raydium Burn & Earn)
             </span>
           </div>
           <div className="flex justify-between">
@@ -215,7 +215,7 @@ export function ConstraintProof() {
             </div>
           )}
           <p className="text-xs mt-2 text-muted-foreground/70">
-            The founder's wallet holds 100% of LP tokens. Liquidity is not burned or locked and can be withdrawn.
+            Liquidity is permanently locked (Raydium Burn & Earn). Trading fees remain claimable through a Raydium Fee Key NFT.
           </p>
         </>
       ),

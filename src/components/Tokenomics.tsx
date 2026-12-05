@@ -147,7 +147,7 @@ const Tokenomics = () => {
             <GlassCard className="p-6">
               <h4 className="font-display text-lg font-bold mb-3 text-primary">Is the liquidity locked?</h4>
               <p className="font-body text-sm text-muted-foreground">
-                No. The Raydium liquidity pool is supplied from the founder's wallet and is not burned or locked. 50M TRN are locked on Streamflow until September 2027. The treasury wallet holds about 254M TRN and is not locked. All of this can be checked on Solscan.
+                Yes. On December 5, 2026, 100% of the Raydium liquidity pool tokens were permanently locked through Raydium Burn & Earn. The liquidity can never be withdrawn. The founder keeps the right to claim trading fees through a Raydium Fee Key NFT. Separately, 50M TRN are locked on Streamflow until September 2027, and the treasury wallet holds about 254M TRN that are not locked. All of this can be checked on Solscan.
               </p>
             </GlassCard>
           </div>

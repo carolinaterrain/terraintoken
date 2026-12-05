@@ -280,7 +280,7 @@ const Whitepaper = () => {
                       ["Contract Address", <ContractAddress key="c" />],
                       ["Total Supply", "1,250,000,000 (fixed)"],
                       ["Mint Authority", "Revoked (no future minting possible)"],
-                      ["Liquidity Pool", "Founder-provided. Not burned or locked."],
+                      ["Liquidity Pool", "Permanently locked (Raydium Burn & Earn, Dec 5, 2026)"],
                       ["Metadata", "Locked"],
                       ["Founder Allocation", "50M TRN locked on Streamflow until September 2027. Treasury holds about 254M TRN and is not locked."],
                       ["Interest Setting", INTEREST_SETTING_DISCLOSURE],
@@ -316,12 +316,12 @@ const Whitepaper = () => {
 
               <H3>3.4 Liquidity and Locks</H3>
               <P>
-                The Raydium liquidity pool is supplied from the founder's wallet and is not burned or locked, so it can be withdrawn. 50M TRN are locked on Streamflow until September 2027. The treasury wallet H3WwWaX1Afj2kpCsCsawZqxk5CHpXDHz9FzLgZmyPecu holds about 254M TRN and is not locked. These facts are public on Solscan and RugCheck.
+                On December 5, 2026, 100% of the Raydium CPMM liquidity pool tokens were permanently locked through Raydium Burn & Earn. They are held by the Raydium Lock CPMM LP Authority and can never be withdrawn. Trading fees remain claimable through a Raydium Fee Key NFT. Lock transaction: 3nGbbo47V1TCptENjr7XVAWEJfygnzxNjxGLQh4HNZ9bTESXXa8K6HZn2VW2S3FR6qKwVigRjnrG4HpA2GmrMEw2. 50M TRN are locked on Streamflow until September 2027. The treasury wallet H3WwWaX1Afj2kpCsCsawZqxk5CHpXDHz9FzLgZmyPecu holds about 254M TRN and is not locked.
               </P>
 
               <H3>3.5 Founder Holdings and Streamflow Lock</H3>
               <P>
-                The founder's wallet holds 100% of the Raydium LP tokens. They are not burned or locked. 50M TRN are locked in a Streamflow vault until September 2027. The treasury wallet holds about 254M TRN and is not locked. The Streamflow lock does not lock the liquidity pool or all founder holdings.
+                50M TRN are locked in a Streamflow vault until September 2027. The treasury wallet holds about 254M TRN and is not locked. The Streamflow lock does not cover all founder holdings.
               </P>
 
               <H3>3.6 The Naming Collision — Read This Carefully</H3>
@@ -413,7 +413,7 @@ const Whitepaper = () => {
               <GlassCard className="p-5 md:p-6 mb-4">
                 <ul className="space-y-2.5">
                   {[
-                    { s: "live" as const, t: "Token deployed on Solana Token-2022. Mint and freeze authority revoked. 50M TRN locked on Streamflow until September 2027. Liquidity is provided by the founder's wallet and is not locked." },
+                    { s: "live" as const, t: "Token deployed on Solana Token-2022. Mint and freeze authority revoked. Raydium liquidity permanently locked through Burn & Earn on December 5, 2026. 50M TRN locked on Streamflow until September 2027." },
                     { s: "live" as const, t: INTEREST_SETTING_DISCLOSURE },
                     { s: "live" as const, t: "Carolina Terrain LLC operating as licensed contractor (NC #CL.1872)." },
                     { s: "live" as const, t: "TerrainVision AI live for site analysis." },
@@ -662,7 +662,7 @@ const Whitepaper = () => {
                   "Total supply equals 1,250,000,000 on Solscan",
                   "Mint authority is disabled on Solscan",
                   "Token-2022 program is in use on Solscan",
-                  "The founder holds 100% of LP tokens. Liquidity is not burned or locked. 50M TRN are locked on Streamflow until September 2027.",
+                  "Raydium liquidity is permanently locked through Burn & Earn. 50M TRN are locked on Streamflow until September 2027.",
                   "Carolina Terrain LLC is licensed under NC #CL.1872 (verifiable through state systems)",
                   "At least one operational ecosystem site (terrainvision-ai.com, stormwaterscm.com, or www.carolinaterrain.com) resolves correctly",
                 ].map((item, i) => (

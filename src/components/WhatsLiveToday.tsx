@@ -8,7 +8,7 @@ interface StatusItem {
 }
 
 const items: StatusItem[] = [
-  { status: "live", text: "Token deployed on Solana Token-2022. Mint and freeze authority revoked. 50M TRN locked on Streamflow until September 2027. Liquidity is provided by the founder's wallet and is not locked." },
+  { status: "live", text: "Token deployed on Solana Token-2022. Mint and freeze authority revoked. Raydium liquidity permanently locked through Burn & Earn on December 5, 2026. 50M TRN locked on Streamflow until September 2027." },
   { status: "live", text: INTEREST_SETTING_DISCLOSURE },
   { status: "live", text: "Carolina Terrain LLC operating as licensed contractor (NC #CL.1872)." },
   { status: "live", text: "Terrain Vision AI live for site analysis." },
